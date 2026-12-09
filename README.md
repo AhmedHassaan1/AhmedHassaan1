@@ -1,10 +1,14 @@
-<div align="center">
-  <img src="assets/profile/banner.webp" width="100%" alt="Ahmed Hassaan, full-stack developer" />
-</div>
+<p align="center">
+  <img src="assets/profile/banner.webp" width="100%" alt="Ahmed Hassaan · Full-Stack Developer" />
+</p>
+
+<h1 align="center">Bilingual web products for Egyptian businesses</h1>
 
 <p align="center">
-  <strong>Full-Stack Developer · Egypt</strong><br />
-  I build bilingual web applications for Egyptian businesses, from storefronts and booking experiences to databases and admin tools.
+  I build Arabic and English storefronts, booking flows, and interactive experiences, from the first customer interaction to the admin tools behind it.
+</p>
+<p align="center" dir="rtl" lang="ar">
+  بطوّر متاجر وأنظمة حجز وتجارب تفاعلية بالعربي والإنجليزي، مع لوحات الإدارة اللي بتشغّلها.
 </p>
 
 <p align="center">
@@ -13,68 +17,95 @@
   <a href="https://wa.me/201022677775"><img src="https://img.shields.io/badge/WhatsApp-172130?style=flat-square&amp;logo=whatsapp&amp;logoColor=white" alt="Contact Ahmed on WhatsApp" /></a>
 </p>
 
-## Projects
+## Selected work · المشاريع
 
 [Fat7t 5er](#fat7t-5er) · [ZEDA Barber](#zeda-barber) · [Da3wa Invitations](#da3wa-invitations)
 
 ### Fat7t 5er
 
-A bilingual electronics storefront for the Egyptian market. Shoppers can filter the catalog, compare products, choose variants, and place guest orders through WhatsApp. The admin dashboard manages inventory, order records, and homepage content.
+An electronics storefront for Egypt. Customers can filter and compare products, choose variants, and check out through WhatsApp. The admin dashboard handles inventory, orders, and storefront content.
 
-**Stack** · TypeScript, Next.js, React, Tailwind CSS, PostgreSQL, Prisma
-
-[**Open storefront ↗**](https://fat7t-5er.vercel.app) · [View repository](https://github.com/AhmedHassaan1/fat7t-5er)
-
-<a href="https://fat7t-5er.vercel.app"><img src="assets/profile/fat7t-5er-home.webp" width="100%" alt="Fat7t 5er electronics storefront homepage" /></a>
-
-<p align="center">
-  <a href="assets/profile/fat7t-5er-detail.webp"><img src="assets/profile/fat7t-5er-detail.webp" width="49%" alt="Fat7t 5er · Electronics catalog with filters" /></a>
-  <a href="assets/profile/fat7t-5er-extra.webp"><img src="assets/profile/fat7t-5er-extra.webp" width="49%" alt="Fat7t 5er · Product detail with price and purchase actions" /></a>
+<p dir="rtl" lang="ar">
+  متجر إلكترونيات للسوق المصري، فيه فلترة ومقارنة للمنتجات واختيار للمواصفات وإتمام للطلب عبر واتساب، مع لوحة لإدارة المخزون والطلبات ومحتوى المتجر.
 </p>
 
-*Storefront homepage · Electronics catalog with filters · Product detail with price and purchase actions*
+**Built with · التقنيات**  TypeScript · Next.js · React · Tailwind CSS · PostgreSQL · Prisma
+
+[**Store · العربية**](https://fat7t-5er.vercel.app/ar) · [English store](https://fat7t-5er.vercel.app/en) · [Source · الكود](https://github.com/AhmedHassaan1/fat7t-5er)
+
+<p align="center">
+  <a href="assets/profile/demos/fat7t-5er.gif"><img src="assets/profile/demos/fat7t-5er.gif" width="370" alt="Fat7t 5er mobile demo. Arabic homepage, phone category, product details, and the English storefront." /></a>
+</p>
+<p align="center"><sub>Home → Phones → iPhone XS → English storefront</sub></p>
+<p align="center" dir="rtl" lang="ar"><sub>الرئيسية ← الهواتف ← تفاصيل المنتج ← المتجر بالإنجليزي</sub></p>
+
+<details>
+<summary>Still views · لقطات ثابتة</summary>
+
+[Storefront · الرئيسية](assets/profile/fat7t-5er-home.webp) · [Catalog · الكتالوج](assets/profile/fat7t-5er-detail.webp) · [Product detail · تفاصيل المنتج](assets/profile/fat7t-5er-extra.webp)
+
+</details>
 
 ---
 
 ### ZEDA Barber
 
-A bilingual website for a barbershop in Qalyubia, Egypt. Customers can explore services and the shop’s gallery, choose a barber, and book through WhatsApp. A Supabase-backed admin area manages services, gallery items, and team content.
+A bilingual barbershop website that turns browsing into a booking. Customers pick grooming services and a barber, then confirm their request through WhatsApp.
 
-**Stack** · TypeScript, Next.js, React, Tailwind CSS, Supabase
-
-[**Open website ↗**](https://zeda-barber.vercel.app) · [View repository](https://github.com/AhmedHassaan1/zeda-barber)
-
-<a href="https://zeda-barber.vercel.app"><img src="assets/profile/zeda-barber-home.webp" width="100%" alt="ZEDA Barber website homepage" /></a>
-
-<p align="center">
-  <a href="assets/profile/zeda-barber-detail.webp"><img src="assets/profile/zeda-barber-detail.webp" width="49%" alt="ZEDA Barber · Hair and grooming services" /></a>
-  <a href="assets/profile/zeda-barber-extra.webp"><img src="assets/profile/zeda-barber-extra.webp" width="49%" alt="ZEDA Barber · Appointment builder and service selection" /></a>
+<p dir="rtl" lang="ar">
+  موقع لصالون حلاقة بيخلّي العميل يتصفّح الخدمات، يختار الحلاق، ويكمّل طلب الحجز عبر واتساب.
 </p>
 
-*Barbershop homepage · Hair and grooming services · Appointment builder and service selection*
+**Built with · التقنيات**  TypeScript · Next.js · React · Tailwind CSS · Supabase
+
+[**Live site · الموقع**](https://zeda-barber.vercel.app) · [Source · الكود](https://github.com/AhmedHassaan1/zeda-barber)
+
+<p align="center">
+  <a href="assets/profile/demos/zeda-barber.gif"><img src="assets/profile/demos/zeda-barber.gif" width="370" alt="ZEDA Barber mobile demo. Arabic homepage and services, then barber and date selection in English." /></a>
+</p>
+<p align="center"><sub>Home → Services → Choose a barber → Pick a date</sub></p>
+<p align="center" dir="rtl" lang="ar"><sub>الرئيسية ← الخدمات ← اختيار الحلاق ← اختيار اليوم</sub></p>
+
+<details>
+<summary>Still views · لقطات ثابتة</summary>
+
+[Homepage · الرئيسية](assets/profile/zeda-barber-home.webp) · [Services · الخدمات](assets/profile/zeda-barber-detail.webp) · [Booking · الحجز](assets/profile/zeda-barber-extra.webp)
+
+</details>
 
 ---
 
 ### Da3wa Invitations
 
-A bilingual digital invitation platform for weddings, engagements, birthdays, and baby showers. Its catalog includes interactive previews with animated openings and Arabic and English layouts.
+Digital invitations for weddings, engagements, birthdays, and baby showers. Visitors can browse interactive templates with animated openings and Arabic or English layouts.
 
-**Stack** · TypeScript, JavaScript, HTML, CSS, Next.js, React, Tailwind CSS, GSAP, Motion
-
-[**Browse invitations ↗**](https://engaz-media-invitations.vercel.app) · [View repository](https://github.com/AhmedHassaan1/da3wa-invitations)
-
-<p align="center">
-  <a href="assets/profile/da3wa-invitations-home.webp"><img src="assets/profile/da3wa-invitations-home.webp" width="31%" alt="Da3wa Hadeel mobile invitation preview" /></a>
-  <a href="assets/profile/da3wa-invitations-detail.webp"><img src="assets/profile/da3wa-invitations-detail.webp" width="31%" alt="Da3wa Van Gogh mobile invitation preview" /></a>
-  <a href="assets/profile/da3wa-invitations-extra.webp"><img src="assets/profile/da3wa-invitations-extra.webp" width="31%" alt="Da3wa Neon mobile invitation preview" /></a>
+<p dir="rtl" lang="ar">
+  منصة دعوات رقمية للأفراح والخطوبة وأعياد الميلاد وحفلات استقبال المواليد، بقوالب تفاعلية وافتتاحيات متحركة وتصميمات عربية وإنجليزية.
 </p>
 
-*Mobile invitation previews · Hadeel, Van Gogh, and Neon*
+**Built with · التقنيات**  TypeScript · Next.js · React · Tailwind CSS · GSAP · Motion
 
-## Toolkit
+[**Live gallery · معرض الدعوات**](https://engaz-media-invitations.vercel.app) · [Interactive invitation · جرّب الدعوة](https://engaz-media-invitations.vercel.app/invite/da3wa-vangogh) · [Source · الكود](https://github.com/AhmedHassaan1/da3wa-invitations)
+
+<p align="center">
+  <a href="assets/profile/demos/da3wa-invitations.gif"><img src="assets/profile/demos/da3wa-invitations.gif" width="370" alt="Da3wa Invitations mobile demo. Homepage, wedding catalog, and the animated Van Gogh invitation in Arabic and English." /></a>
+</p>
+<p align="center"><sub>Home → Wedding catalog → Open Van Gogh → English invitation</sub></p>
+<p align="center" dir="rtl" lang="ar"><sub>الرئيسية ← قوالب الزفاف ← فتح دعوة فان جوخ ← الدعوة بالإنجليزي</sub></p>
+
+<details>
+<summary>Still views · لقطات ثابتة</summary>
+
+[Hadeel · هديل](assets/profile/da3wa-invitations-home.webp) · [Van Gogh · فان جوخ](assets/profile/da3wa-invitations-detail.webp) · [Neon · نيون](assets/profile/da3wa-invitations-extra.webp)
+
+</details>
+
+## Toolkit · الأدوات
 
 <p>
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nodejs,postgres,prisma,supabase,git,github,vercel&amp;perline=6" alt="TypeScript, JavaScript, Next.js, React, Tailwind CSS, Node.js, PostgreSQL, Prisma, Supabase, Git, GitHub, and Vercel" width="330" /></a>
 </p>
 
-I'm available for freelance work, long-term collaborations, and full-time roles. [Email me](mailto:a.hassaan.emam@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/ahmeedhassaan0).
+Open to freelance work, collaborations, and full-time roles. [Get in touch · تواصل معايا](mailto:a.hassaan.emam@gmail.com).
+
+<p dir="rtl" lang="ar">متاح للمشاريع المستقلة والتعاون وفرص العمل بدوام كامل.</p>
