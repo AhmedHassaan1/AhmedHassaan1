@@ -123,7 +123,6 @@ function render() {
     $("phone-poster").src = imagePath(project.shots.find(item => item[0] === "phone"));
     $("phone-window").href = project.live;
   } else {
-    $("phone").referrerPolicy = project.key === "fat" ? "unsafe-url" : "strict-origin-when-cross-origin";
     $("phone").src = project.live;
   }
   $("desktop").alt = `Desktop walkthrough of ${project.name}`;
