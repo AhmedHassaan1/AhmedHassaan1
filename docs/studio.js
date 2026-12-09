@@ -2,7 +2,7 @@ const projects = {
   "fat7t-5er": {
     key: "fat", name: "Fat7t 5er", type: "Electronics shop", accent: "#ffab60",
     desc: "I built this for an electronics shop in Egypt. The catalog handles comparison and product options, and customers can finish an order over WhatsApp.",
-    live: "https://fat7t-5er.vercel.app/ar", externalPhone: true,
+    live: "https://fat7t-5er.vercel.app/ar",
     stack: ["TypeScript", "Next.js", "React", "Tailwind CSS", "PostgreSQL", "Prisma"],
     tour: "Storefront → catalog → iPhone XS → Arabic product page",
     shots: [["home","Storefront"],["catalog","Product catalog"],["product","Product detail"],["arabic","Arabic product page"],["phone","Mobile catalog"]]
@@ -123,6 +123,7 @@ function render() {
     $("phone-poster").src = imagePath(project.shots.find(item => item[0] === "phone"));
     $("phone-window").href = project.live;
   } else {
+    $("phone").referrerPolicy = project.key === "fat" ? "unsafe-url" : "strict-origin-when-cross-origin";
     $("phone").src = project.live;
   }
   $("desktop").alt = `Desktop walkthrough of ${project.name}`;
