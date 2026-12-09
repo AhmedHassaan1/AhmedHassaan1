@@ -21,7 +21,7 @@ I built this for an electronics shop in Egypt. Customers can compare products an
   <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/?shot=product#fat7t-5er"><img src="docs/media/fat-product-card.webp" alt="Open the Fat7t 5er product screenshot" width="32%"></a>
 </p>
 
-[**Open studio ↗**](https://ahmedhassaan1.github.io/AhmedHassaan1/#fat7t-5er) · [Desktop GIF](docs/media/fat-desktop.gif) · [Live store](https://fat7t-5er.vercel.app/ar) · [Source](https://github.com/AhmedHassaan1/fat7t-5er)
+[**Open studio ↗**](https://ahmedhassaan1.github.io/AhmedHassaan1/#fat7t-5er) · [Desktop GIF](docs/media/fat-desktop.gif) · [Live store](https://fat7t-5er.vercel.app/ar)
 
 ---
 
@@ -37,7 +37,7 @@ A website for a neighborhood barbershop. Visitors can look through the shop’s 
   <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/?shot=booking#zeda-barber"><img src="docs/media/zeda-booking-card.webp" alt="Open the ZEDA booking screenshot" width="32%"></a>
 </p>
 
-[**Open studio ↗**](https://ahmedhassaan1.github.io/AhmedHassaan1/#zeda-barber) · [Desktop GIF](docs/media/zeda-desktop.gif) · [Live site](https://zeda-barber.vercel.app/) · [Source](https://github.com/AhmedHassaan1/zeda-barber)
+[**Open studio ↗**](https://ahmedhassaan1.github.io/AhmedHassaan1/#zeda-barber) · [Desktop GIF](docs/media/zeda-desktop.gif) · [Live site](https://zeda-barber.vercel.app/)
 
 ---
 
@@ -53,7 +53,7 @@ A catalog of digital invitations for weddings and other celebrations. I gave eac
   <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/?shot=template#da3wa-invitations"><img src="docs/media/da-template-card.webp" alt="Open the Van Gogh invitation design screenshot" width="32%"></a>
 </p>
 
-[**Open studio ↗**](https://ahmedhassaan1.github.io/AhmedHassaan1/#da3wa-invitations) · [Desktop GIF](docs/media/da-desktop.gif) · [Live site](https://engaz-media-invitations.vercel.app/) · [Source](https://github.com/AhmedHassaan1/da3wa-invitations)
+[**Open studio ↗**](https://ahmedhassaan1.github.io/AhmedHassaan1/#da3wa-invitations) · [Desktop GIF](docs/media/da-desktop.gif) · [Live site](https://engaz-media-invitations.vercel.app/)
 
 ---
 

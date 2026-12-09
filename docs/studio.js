@@ -26,7 +26,6 @@ const projects = {
 };
 
 const $ = (id) => document.getElementById(id);
-const repo = "https://github.com/AhmedHassaan1/";
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const pointer = matchMedia("(pointer: fine)");
 const lightbox = $("lightbox");
@@ -115,7 +114,6 @@ function render() {
   $("project-desc").textContent = project.desc;
   $("project-tour").textContent = project.tour;
   $("project-live").href = project.live;
-  $("project-code").href = repo + slug;
   $("phone-link").href = project.live;
   $("phone").hidden = Boolean(project.externalPhone);
   $("phone-fallback").hidden = !project.externalPhone;
