@@ -1,164 +1,80 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00E5FF,100:0d1117&height=130&section=header" width="100%"/>
-
-<br/>
-
-# Ahmed Hassaan
-
-### Full-Stack Developer
-
-<p>Building scalable, production-grade web applications  from architecture to deployment.</p>
-
-<br/>
-
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a.hassaan.emam@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmeedhassaan0)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201022677775)
-[![Portfolio](https://img.shields.io/badge/Live%20Project-00E5FF?style=for-the-badge&logo=vercel&logoColor=black)](https://fat7t-5er.vercel.app)
-
-<br/>
-
+  <img src="assets/profile/banner.webp" width="100%" alt="Ahmed Hassaan, full-stack developer" />
 </div>
 
----
+<p align="center">
+  <strong>Full-Stack Developer · Egypt</strong><br />
+  I build bilingual web applications for Egyptian businesses, from storefronts and booking experiences to databases and admin tools.
+</p>
 
-## About Me
+<p align="center">
+  <a href="mailto:a.hassaan.emam@gmail.com"><img src="https://img.shields.io/badge/Email-172130?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Ahmed" /></a>
+  <a href="https://linkedin.com/in/ahmeedhassaan0"><img src="https://img.shields.io/badge/LinkedIn-172130?style=flat-square" alt="Ahmed on LinkedIn" /></a>
+  <a href="https://wa.me/201022677775"><img src="https://img.shields.io/badge/WhatsApp-172130?style=flat-square&amp;logo=whatsapp&amp;logoColor=white" alt="Contact Ahmed on WhatsApp" /></a>
+</p>
 
-I'm a Full-Stack Developer based in Egypt, focused on building production-grade web applications â€” not prototypes. My work spans the full stack: from database schema and server-side logic to responsive, performant UIs.
+## Projects
 
-I care about **system design**, **clean architecture**, and shipping things that actually work at scale. My current focus is the Egyptian e-commerce space, where I'm building [Fat7t 5er](https://fat7t-5er.vercel.app) â€” a bilingual, full-featured platform engineered from the ground up.
-
-```typescript
-const ahmed = {
-  role     : "Full-Stack Developer",
-  location : "Egypt",
-  stack: {
-    frontend : ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    backend  : ["Node.js", "Server Actions", "REST APIs"],
-    database : ["PostgreSQL", "Prisma ORM"],
-    tooling  : ["Git", "GitHub", "Vercel", "VS Code"],
-  },
-  building : "Fat7t 5er â€” Modern Egyptian E-Commerce Platform",
-  principle: "Build products, not pages.",
-};
-```
-
----
-
-## Featured Project
-
-<div align="center">
+[Fat7t 5er](#fat7t-5er) · [ZEDA Barber](#zeda-barber) · [Da3wa Invitations](#da3wa-invitations)
 
 ### Fat7t 5er
 
-<p>A bilingual (Arabic/English) e-commerce platform built for the Egyptian market,<br/>with a production-grade tech stack and real business logic.</p>
+A bilingual electronics storefront for the Egyptian market. Shoppers can filter the catalog, compare products, choose variants, and place guest orders through WhatsApp. The admin dashboard manages inventory, order records, and homepage content.
 
-**[fat7t-5er.vercel.app](https://fat7t-5er.vercel.app)**
+**Stack** · TypeScript, Next.js, React, Tailwind CSS, PostgreSQL, Prisma
 
-<br/>
+[**Open storefront ↗**](https://fat7t-5er.vercel.app) · [View repository](https://github.com/AhmedHassaan1/fat7t-5er)
 
-<a href="https://fat7t-5er.vercel.app">
-  <img src="https://raw.githubusercontent.com/AhmedHassaan2/fat7t-5er/main/portfolio/screenshots/preview.gif" width="88%" alt="Fat7t 5er â€” Live Preview" />
-</a>
+<a href="https://fat7t-5er.vercel.app"><img src="assets/profile/fat7t-5er-home.webp" width="100%" alt="Fat7t 5er electronics storefront homepage" /></a>
 
-</div>
+<p align="center">
+  <a href="assets/profile/fat7t-5er-detail.webp"><img src="assets/profile/fat7t-5er-detail.webp" width="49%" alt="Fat7t 5er · Electronics catalog with filters" /></a>
+  <a href="assets/profile/fat7t-5er-extra.webp"><img src="assets/profile/fat7t-5er-extra.webp" width="49%" alt="Fat7t 5er · Product detail with price and purchase actions" /></a>
+</p>
 
-<br/>
-
-| Feature | Description |
-|---|---|
-| Bilingual Support | Full Arabic and English with RTL layout switching |
-| WhatsApp Checkout | Direct order flow via WhatsApp â€” no payment friction |
-| Product Variants | Size and color matrix with real-time stock management |
-| Product Comparison | Side-by-side comparison engine across multiple items |
-| Role-Based Access | Admin, editor, and customer permission layers |
-| Advanced Search | Fast, filtered search across the full product catalog |
-| Section Builder | Dynamic storefront layout builder for store admins |
-| SEO Optimized | Server-rendered pages with structured metadata |
-
-<br/>
-
-<div align="center">
-
-`Next.js` &nbsp;آ·&nbsp; `TypeScript` &nbsp;آ·&nbsp; `PostgreSQL` &nbsp;آ·&nbsp; `Prisma` &nbsp;آ·&nbsp; `Tailwind CSS` &nbsp;آ·&nbsp; `Vercel`
-
-</div>
+*Storefront homepage · Electronics catalog with filters · Product detail with price and purchase actions*
 
 ---
 
-## Tech Stack
+### ZEDA Barber
 
-<div align="center">
+A bilingual website for a barbershop in Qalyubia, Egypt. Customers can explore services and the shop’s gallery, choose a barber, and book through WhatsApp. A Supabase-backed admin area manages services, gallery items, and team content.
 
-| Layer | Technologies |
-|---|---|
-| Frontend | Next.js, React, TypeScript, JavaScript |
-| Styling | Tailwind CSS |
-| Backend | Node.js, Server Actions, Express |
-| Database | PostgreSQL, Prisma ORM |
-| DevOps | Git, GitHub, Vercel |
+**Stack** · TypeScript, Next.js, React, Tailwind CSS, Supabase
 
-<br/>
+[**Open website ↗**](https://zeda-barber.vercel.app) · [View repository](https://github.com/AhmedHassaan1/zeda-barber)
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,nodejs,postgres,prisma,tailwind,git,github,vercel&perline=5" />
+<a href="https://zeda-barber.vercel.app"><img src="assets/profile/zeda-barber-home.webp" width="100%" alt="ZEDA Barber website homepage" /></a>
 
-</div>
+<p align="center">
+  <a href="assets/profile/zeda-barber-detail.webp"><img src="assets/profile/zeda-barber-detail.webp" width="49%" alt="ZEDA Barber · Hair and grooming services" /></a>
+  <a href="assets/profile/zeda-barber-extra.webp"><img src="assets/profile/zeda-barber-extra.webp" width="49%" alt="ZEDA Barber · Appointment builder and service selection" /></a>
+</p>
 
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=AhmedHassaan2&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-&nbsp;&nbsp;
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedHassaan2&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=AhmedHassaan2&theme=tokyonight&hide_border=true" />
-
-</div>
+*Barbershop homepage · Hair and grooming services · Appointment builder and service selection*
 
 ---
 
-## Engineering Philosophy
+### Da3wa Invitations
 
-```
-Build products,    not pages.
-Solve problems,    not tickets.
-Design systems,    not components.
-Ship outcomes,     not features.
-```
+A bilingual digital invitation platform for weddings, engagements, birthdays, and baby showers. Its catalog includes interactive previews with animated openings and Arabic and English layouts.
 
----
+**Stack** · TypeScript, JavaScript, HTML, CSS, Next.js, React, Tailwind CSS, GSAP, Motion
 
-## Work With Me
+[**Browse invitations ↗**](https://engaz-media-invitations.vercel.app) · [View repository](https://github.com/AhmedHassaan1/da3wa-invitations)
 
-<div align="center">
+<p align="center">
+  <a href="assets/profile/da3wa-invitations-home.webp"><img src="assets/profile/da3wa-invitations-home.webp" width="31%" alt="Da3wa Hadeel mobile invitation preview" /></a>
+  <a href="assets/profile/da3wa-invitations-detail.webp"><img src="assets/profile/da3wa-invitations-detail.webp" width="31%" alt="Da3wa Van Gogh mobile invitation preview" /></a>
+  <a href="assets/profile/da3wa-invitations-extra.webp"><img src="assets/profile/da3wa-invitations-extra.webp" width="31%" alt="Da3wa Neon mobile invitation preview" /></a>
+</p>
 
-I am available for freelance work, long-term collaborations, and full-time positions.
-<br/>
-If you have a project worth building â€” let's talk.
+*Mobile invitation previews · Hadeel, Van Gogh, and Neon*
 
-<br/>
+## Toolkit
 
-| Channel | Contact |
-|---|---|
-| Email | [a.hassaan.emam@gmail.com](mailto:a.hassaan.emam@gmail.com) |
-| LinkedIn | [linkedin.com/in/ahmeedhassaan0](https://linkedin.com/in/ahmeedhassaan0) |
-| WhatsApp | [+20 102 267 7775](https://wa.me/201022677775) |
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nodejs,postgres,prisma,supabase,git,github,vercel&amp;perline=6" alt="TypeScript, JavaScript, Next.js, React, Tailwind CSS, Node.js, PostgreSQL, Prisma, Supabase, Git, GitHub, and Vercel" width="330" /></a>
+</p>
 
-
-<br/>
-
----
-
-*Code is not just what I write  it is how I solve problems.*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00E5FF,100:0d1117&height=100&section=footer" width="100%"/>
-
-</div>
+I'm available for freelance work, long-term collaborations, and full-time roles. [Email me](mailto:a.hassaan.emam@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/ahmeedhassaan0).
