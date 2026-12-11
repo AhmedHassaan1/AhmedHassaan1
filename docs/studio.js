@@ -1,23 +1,23 @@
 const projects = {
   "fat7t-5er": {
-    key: "fat", name: "Fat7t 5er", type: "Electronics shop", accent: "#ffab60",
-    desc: "I built this for an electronics shop in Egypt. The catalog handles comparison and product options, and customers can finish an order over WhatsApp.",
+    key: "fat", name: "Fat7t 5er", type: "Electronics shop",
+    desc: "An electronics store with product comparison and WhatsApp ordering.",
     live: "https://fat7t-5er.vercel.app/ar",
     stack: ["TypeScript", "Next.js", "React", "Tailwind CSS", "PostgreSQL", "Prisma"],
     tour: "Storefront → catalog → iPhone XS → Arabic product page",
     shots: [["home","Storefront"],["catalog","Product catalog"],["product","Product detail"],["arabic","Arabic product page"],["phone","Mobile catalog"]]
   },
   "zeda-barber": {
-    key: "zeda", name: "ZEDA Barber", type: "Barbershop bookings", accent: "#eac178",
-    desc: "A site for a neighborhood barbershop. Customers can see the shop’s work, pick a service and barber, and carry the appointment request into WhatsApp.",
+    key: "zeda", name: "ZEDA Barber", type: "Barbershop bookings",
+    desc: "A barbershop site for browsing services and booking appointments.",
     live: "https://zeda-barber.vercel.app/",
     stack: ["TypeScript", "Next.js", "React", "Tailwind CSS", "Supabase"],
     tour: "Homepage → services → work gallery → booking",
     shots: [["home","Homepage"],["services","Services"],["gallery","Barbershop gallery"],["booking","Booking"],["phone","English mobile homepage"]]
   },
   "da3wa-invitations": {
-    key: "da", name: "Da3wa Invitations", type: "Digital invitations", accent: "#ecca91",
-    desc: "A catalog for digital invitations. Each design has an opening of its own, and guests can read the invitation in Arabic or English.",
+    key: "da", name: "Da3wa Invitations", type: "Digital invitations",
+    desc: "A digital invitation catalog with animated openings and Arabic and English previews.",
     live: "https://engaz-media-invitations.vercel.app/",
     stack: ["TypeScript", "Next.js", "React", "Tailwind CSS", "GSAP", "Motion"],
     tour: "Homepage → wedding catalog → opening → English invitation",
@@ -32,6 +32,14 @@ const lightbox = $("lightbox");
 let project;
 let position = 0;
 let playing = false;
+
+const phoneViewport = document.querySelector(".phone");
+const phoneLayoutWidth = 390;
+const phoneResize = new ResizeObserver(([entry]) => {
+  const scale = entry.contentRect.width / phoneLayoutWidth;
+  if (scale > 0) phoneViewport.style.setProperty("--phone-scale", String(scale));
+});
+phoneResize.observe(phoneViewport);
 
 function imagePath(shot) { return `media/${project.key}-${shot[0]}.webp`; }
 function tourPath() { return `media/${project.key}-desktop.gif`; }
@@ -104,7 +112,6 @@ function render() {
   project = projects[slug];
   if (lightbox.open) lightbox.close();
   document.title = `${project.name} — Ahmed Hassaan`;
-  document.documentElement.style.setProperty("--accent", project.accent);
   for (const link of document.querySelectorAll(".tabs a")) {
     if (link.hash === "#" + slug) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
