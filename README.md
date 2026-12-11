@@ -7,7 +7,13 @@
 
 Explore the projects below for walkthroughs and screenshots, then open the Studio to try the live mobile sites.
 
-[Projects](#selected-work) · [About](#about) · [Skills](#skills) · [GitHub activity](#github-activity) · [Contact](#contact)
+<p align="center">
+  <a href="#selected-work"><img src="docs/media/ryme/button-projects.svg" alt="Projects" width="91" height="40"></a>
+  <a href="#about"><img src="docs/media/ryme/button-about.svg" alt="About" width="78" height="40"></a>
+  <a href="#skills"><img src="docs/media/ryme/button-skills.svg" alt="Skills" width="76" height="40"></a>
+  <a href="#github-activity"><img src="docs/media/ryme/button-activity.svg" alt="GitHub activity" width="128" height="40"></a>
+  <a href="#contact"><img src="docs/media/ryme/button-contact.svg" alt="Contact" width="89" height="40"></a>
+</p>
 
 ## Selected work
 
@@ -28,7 +34,11 @@ An electronics store with product comparison and WhatsApp ordering.
   <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/?shot=product#fat7t-5er"><img src="docs/media/fat-product-card.webp" alt="Open the Fat7t 5er product screenshot" width="32%"></a>
 </p>
 
-[**Open studio ↗**](https://ahmedhassaan1.github.io/AhmedHassaan1/#fat7t-5er) · [Desktop GIF](docs/media/fat-desktop.gif) · [Live store](https://fat7t-5er.vercel.app/ar)
+<p align="center">
+  <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/#fat7t-5er"><img src="docs/media/ryme/button-open-studio.svg" alt="Open Studio" width="105" height="40"></a>
+  <a href="docs/media/fat-desktop.gif"><img src="docs/media/ryme/button-desktop-gif.svg" alt="Desktop GIF" width="102" height="40"></a>
+  <a href="https://fat7t-5er.vercel.app/ar"><img src="docs/media/ryme/button-live-site.svg" alt="Live store" width="78" height="40"></a>
+</p>
 
 ---
 
@@ -49,7 +59,11 @@ A barbershop site for browsing services and booking appointments.
   <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/?shot=booking#zeda-barber"><img src="docs/media/zeda-booking-card.webp" alt="Open the ZEDA booking screenshot" width="32%"></a>
 </p>
 
-[**Open studio ↗**](https://ahmedhassaan1.github.io/AhmedHassaan1/#zeda-barber) · [Desktop GIF](docs/media/zeda-desktop.gif) · [Live site](https://zeda-barber.vercel.app/)
+<p align="center">
+  <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/#zeda-barber"><img src="docs/media/ryme/button-open-studio.svg" alt="Open Studio" width="105" height="40"></a>
+  <a href="docs/media/zeda-desktop.gif"><img src="docs/media/ryme/button-desktop-gif.svg" alt="Desktop GIF" width="102" height="40"></a>
+  <a href="https://zeda-barber.vercel.app/"><img src="docs/media/ryme/button-live-site.svg" alt="Live site" width="78" height="40"></a>
+</p>
 
 ---
 
@@ -70,7 +84,11 @@ A digital invitation catalog with animated openings and Arabic and English previ
   <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/?shot=template#da3wa-invitations"><img src="docs/media/da-template-card.webp" alt="Open the Van Gogh invitation design screenshot" width="32%"></a>
 </p>
 
-[**Open studio ↗**](https://ahmedhassaan1.github.io/AhmedHassaan1/#da3wa-invitations) · [Desktop GIF](docs/media/da-desktop.gif) · [Live site](https://engaz-media-invitations.vercel.app/)
+<p align="center">
+  <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/#da3wa-invitations"><img src="docs/media/ryme/button-open-studio.svg" alt="Open Studio" width="105" height="40"></a>
+  <a href="docs/media/da-desktop.gif"><img src="docs/media/ryme/button-desktop-gif.svg" alt="Desktop GIF" width="102" height="40"></a>
+  <a href="https://engaz-media-invitations.vercel.app/"><img src="docs/media/ryme/button-live-site.svg" alt="Live site" width="78" height="40"></a>
+</p>
 
 ---
 
