@@ -1,9 +1,11 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/ryme/header-still.svg">
-  <img src="docs/media/ryme/header.svg" alt="Ahmed Hassaan · Marketing Manager &amp; Creative Technologist · Engaz Media · Egypt" width="100%">
+  <img src="docs/media/ryme/header.svg" alt="Ahmed Hassaan" width="100%">
 </picture>
 
-I run digital campaigns and build websites and business management systems.
+<p align="center"><a name="about"></a><img src="docs/media/ryme/about.svg" alt="Hi, I’m Ahmed Hassaan. Marketing Manager &amp; Creative Technologist · Engaz Media · Egypt. I build business websites, online stores, landing pages and management systems." width="100%"></p>
+
+Explore the projects below for walkthroughs and screenshots, then open the Studio to try the live mobile sites.
 
 [Projects](#selected-work) · [About](#about) · [Skills](#skills) · [GitHub activity](#github-activity) · [Contact](#contact)
 
@@ -71,10 +73,6 @@ A digital invitation catalog with animated openings and Arabic and English previ
 [**Open studio ↗**](https://ahmedhassaan1.github.io/AhmedHassaan1/#da3wa-invitations) · [Desktop GIF](docs/media/da-desktop.gif) · [Live site](https://engaz-media-invitations.vercel.app/)
 
 ---
-
-## About
-
-<p align="center"><img src="docs/media/ryme/about.svg" alt="Ahmed Hassaan leads digital campaigns and builds business websites, online stores, landing pages and management systems." width="100%"></p>
 
 ## Skills
 
