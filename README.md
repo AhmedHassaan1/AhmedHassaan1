@@ -86,7 +86,7 @@ A digital invitation catalog with animated openings and Arabic and English previ
 
 ## Contact
 
-<p align="center"><img src="docs/media/ryme/footer-display.svg" alt="Get in touch with Ahmed Hassaan" width="100%"></p>
+<p align="center"><img src="docs/media/ryme/footer-display.svg" alt="Thanks for stopping by. Let’s work together." width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/AhmedHassaan1"><img src="docs/media/ryme/contact-github.svg" alt="GitHub" width="144"></a>

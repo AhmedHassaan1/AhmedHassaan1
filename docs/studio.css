@@ -24,7 +24,7 @@ p, h1, h2, h3 { margin: 0; }
 }
 .top a { text-decoration: none; }
 .top .brand { font-size: 17px; color: var(--text); font-weight: 700; }
-.shell, .foot { width: min(1280px, calc(100% - 44px)); margin-inline: auto; }
+.shell { width: min(1280px, calc(100% - 44px)); margin-inline: auto; }
 .head {
   padding: clamp(34px, 7vw, 84px) 0 28px; display: flex; gap: 24px; flex-wrap: wrap;
   align-items: end; justify-content: space-between; border-bottom: 1px solid var(--edge);
@@ -108,7 +108,7 @@ kbd, #image-index { color: var(--muted); }
   .cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 @media (max-width: 700px) {
-  .shell, .foot { width: calc(100% - 24px); }
+  .shell { width: calc(100% - 24px); }
   .top { padding-inline: 12px; }
   .head { gap: 19px; }
   .stage { grid-template-columns: minmax(0,1.55fr) minmax(0,1fr); gap: 8px; }
@@ -207,9 +207,9 @@ button { background: #241c24; border-color: #59424f; }
 dialog { background: var(--panel); }
 dialog img { background: var(--sleek-title); }
 
-.foot { padding-block: 18px 0; text-align: center; }
-.foot > img { width: min(100%, 800px); margin: 0 auto 14px; }
-.foot nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.foot { width: 100%; padding-block: 18px 0; text-align: center; }
+.foot > img { width: 100%; height: auto; margin: 0 auto 14px; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding-inline: 12px; }
 .foot nav a { display: block; border-radius: 8px; }
 .foot nav img { width: 144px; margin: 0; }
 .foot nav a:hover { outline: 1px solid var(--accent); }
