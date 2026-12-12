@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="40" viewBox="0 0 102 40">
+  <title>Desktop GIF</title>
+  <rect x=".5" y=".5" width="101" height="39" rx="9" fill="#0d0d10" stroke="#dc2626"/>
+  <rect x="6" y="8" width="24" height="24" rx="6" fill="#dc2626"/>
+  <g transform="translate(9 11)" fill="none" stroke="#ffffff" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="13" height="11" rx="2"/><path d="m7.5 6.5 4 2.5-4 2.5z"/></g>
+  <text x="34" y="24.5" fill="#ffffff" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">Desktop GIF</text>
+</svg>

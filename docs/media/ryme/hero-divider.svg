@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="28" viewBox="0 0 800 28">
+  <style>
+    .sweep { animation: sweep 8s cubic-bezier(.35,.06,.64,.94) infinite; }
+    @keyframes sweep {
+      0%, 11% { transform: translateX(-92px); }
+      87%, 100% { transform: translateX(720px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep { animation: none; transform: translateX(314px); }
+    }
+  </style>
+  <defs>
+    <clipPath id="track-limit"><rect x="42" y="10" width="716" height="8"/></clipPath>
+  </defs>
+  <path d="M42 18v-4h716v4" fill="none" stroke="#39393d" vector-effect="non-scaling-stroke"/>
+  <path d="M42 14h13m690 0h13" stroke="#dc2626" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+  <g clip-path="url(#track-limit)">
+    <path class="sweep" d="M42 14h88" fill="none" stroke="#dc2626" stroke-width="2.1" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  </g>
+</svg>

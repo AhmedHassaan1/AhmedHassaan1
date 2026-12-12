@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="144" height="46" viewBox="0 0 144 46">
   <title>Project Studio</title>
-  <rect x=".5" y=".5" width="143" height="45" rx="8" fill="#171318" stroke="#57404a"/>
-  <rect x="10" y="9" width="28" height="28" rx="6" fill="#302129"/>
-  <path d="M3 3h12v12H3zm0 4h12M8 7v8" transform="translate(15 14)" fill="none" stroke="#f28791" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x=".5" y=".5" width="143" height="45" rx="8" fill="#18181b" stroke="#dc2626"/>
+  <rect x="10" y="9" width="28" height="28" rx="6" fill="#18181b"/>
+  <path d="M3 3h12v12H3zm0 4h12M8 7v8" transform="translate(15 14)" fill="none" stroke="#dc2626" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="45" y="27.5" font-size="12" font-weight="650" fill="#f5eef0" font-family="system-ui, Arial, sans-serif">Project Studio</text>
-  <path d="M126 26l6-6m-5 0h5v5" fill="none" stroke="#eeb2bb" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 26l6-6m-5 0h5v5" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
