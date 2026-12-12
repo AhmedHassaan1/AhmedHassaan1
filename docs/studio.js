@@ -64,12 +64,12 @@ function moveImage(index) {
   $("full-image").alt = `${project.name} — ${shot[1]}`;
   $("image-caption").textContent = shot[1];
   $("image-index").textContent = `${position + 1} / ${project.shots.length}`;
+  animate($("full-image"), { opacity: [.7, 1] }, { duration: .22 });
 }
 
 function showImage(index) {
   moveImage(index);
   if (!lightbox.open) lightbox.showModal();
-  animate($("full-image"), { opacity: [.65, 1] }, { duration: .24 });
 }
 
 function createCard(shot, index) {
@@ -108,8 +108,10 @@ function createCard(shot, index) {
 
 function render() {
   const requested = location.hash.slice(1);
+  if (requested === "contact" && project) return;
   const slug = Object.hasOwn(projects, requested) ? requested : "fat7t-5er";
   project = projects[slug];
+  document.documentElement.dataset.project = slug;
   if (lightbox.open) lightbox.close();
   document.title = `${project.name} — Ahmed Hassaan`;
   for (const link of document.querySelectorAll(".tabs a")) {
@@ -141,7 +143,8 @@ function render() {
     return item;
   }));
   $("gallery-grid").replaceChildren(...project.shots.map(createCard));
-  animate($("work"), { opacity: [.82, 1], y: [7, 0] }, { duration: .32 });
+  animate(document.querySelector(".project-copy"), { opacity: [.7, 1], y: [9, 0] }, { duration: .36 });
+  animate(document.querySelector(".project-art"), { opacity: [.55, 1] }, { duration: .48 });
 }
 
 $("play").addEventListener("click", () => setPlaying(!playing));
