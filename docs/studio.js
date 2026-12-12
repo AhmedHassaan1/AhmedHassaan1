@@ -3,7 +3,7 @@ const projects = {
     key: "fat", name: "Fat7t 5er", type: "Electronics shop",
     desc: "An electronics store with product comparison and WhatsApp ordering.",
     live: "https://fat7t-5er.vercel.app/ar",
-    stack: ["TypeScript", "Next.js", "React", "Tailwind CSS", "PostgreSQL", "Prisma"],
+    stack: ["HTML", "TypeScript", "Next.js", "React", "Prisma", "Tailwind CSS", "PostgreSQL", "Cloudinary"],
     tour: "Storefront → catalog → iPhone XS → Arabic product page",
     ar: {
       name: "فتحة خير", type: "متجر إلكترونيات",
@@ -22,7 +22,7 @@ const projects = {
     key: "zeda", name: "ZEDA Barber", type: "Barbershop bookings",
     desc: "A barbershop site for browsing services and booking appointments.",
     live: "https://zeda-barber.vercel.app/",
-    stack: ["TypeScript", "Next.js", "React", "Tailwind CSS", "Supabase"],
+    stack: ["HTML", "CSS", "TypeScript", "Next.js", "React", "Tailwind CSS", "Supabase"],
     tour: "Homepage → services → work gallery → booking",
     ar: {
       name: "زيدا للحلاقة", type: "حجوزات الحلاقة",
@@ -41,7 +41,7 @@ const projects = {
     key: "da", name: "Da3wa Invitations", type: "Digital invitations",
     desc: "A digital invitation catalog with animated openings and Arabic and English previews.",
     live: "https://engaz-media-invitations.vercel.app/",
-    stack: ["TypeScript", "Next.js", "React", "Tailwind CSS", "GSAP", "Motion"],
+    stack: ["HTML", "JavaScript", "TypeScript", "Next.js", "React", "Tailwind CSS", "GSAP", "Motion", "Lenis"],
     tour: "Homepage → wedding catalog → opening → English invitation",
     ar: {
       name: "دعوة", type: "دعوات رقمية",
