@@ -1,3 +1,19 @@
+@font-face {
+  font-family: Manrope;
+  src: url("fonts/manrope-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Cairo;
+  src: url("fonts/cairo-arabic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
 :root {
   color-scheme: dark;
   --ink: #000;
@@ -9,7 +25,8 @@
   --accent: #f97316;
   --accent-bright: #f59e0b;
   --button-ink: #140a03;
-  --display: Inter, system-ui, sans-serif;
+  --manrope: "Manrope", system-ui, sans-serif;
+  --display: var(--manrope);
   --mono: ui-monospace, Consolas, monospace;
   --cairo: "Cairo", system-ui, sans-serif;
   --art-focus: 82%;
@@ -26,7 +43,6 @@
   --accent: #e9c176;
   --accent-bright: #f3dbac;
   --button-ink: #121414;
-  --display: "Arial Narrow", "Segoe UI", sans-serif;
 }
 
 :root[data-project="da3wa-invitations"] {
@@ -39,7 +55,6 @@
   --accent: #d4af37;
   --accent-bright: #e9cf7f;
   --button-ink: #0a0a0a;
-  --display: "Playfair Display", Georgia, serif;
 }
 
 :root[dir="rtl"][data-project] {
@@ -53,7 +68,7 @@ body {
   margin: 0;
   background: var(--ink);
   color: var(--text);
-  font: 400 16px/1.55 system-ui, "Segoe UI", sans-serif;
+  font: 400 16px/1.55 var(--manrope);
 }
 [dir="rtl"] body { font: 400 16px/1.65 var(--cairo); }
 a { color: inherit; text-underline-offset: 4px; }
@@ -77,6 +92,7 @@ p, h1, h2, h3 { margin: 0; }
 .top-actions a { color: var(--accent-bright); }
 #language:not([hidden]) { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; }
 #language[lang="ar"] { font-family: var(--cairo); }
+#language[lang="en"] { font-family: var(--manrope); }
 #language svg { flex: none; color: var(--accent-bright); }
 .top a:hover { text-decoration: underline; }
 .top .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 730; }

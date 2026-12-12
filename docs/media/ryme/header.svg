@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="176" viewBox="0 0 800 176">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="176" viewBox="0 0 800 176"><defs><path id="manrope-0" d="M40 0 494 1440H847L1301 0H1053L641 1292H695L288 0ZM293 312V537H1049V312Z"/><path id="manrope-1" d="M140 0V1440H381V834H1063V1440H1303V0H1063V608H381V0Z"/><path id="manrope-2" d="M140 0V1440H357L855 420L1353 1440H1570V0H1345V923L903 0H807L366 923V0Z"/><path id="manrope-3" d="M140 0V1440H1070V1214H381V859H950V633H381V226H1070V0Z"/><path id="manrope-4" d="M140 0V1440H599Q617 1440 671 1439Q724 1438 774 1432Q946 1410 1064 1310Q1182 1211 1243 1057Q1304 903 1304 720Q1304 537 1243 383Q1182 229 1064 129Q946 30 774 8Q725 2 671 1Q617 0 599 0ZM385 227H599Q629 227 676 229Q722 231 758 238Q860 258 924 329Q988 401 1019 504Q1049 607 1049 720Q1049 837 1018 940Q987 1043 922 1113Q858 1183 758 1202Q722 1210 675 1211Q629 1213 599 1213H385Z"/><path id="manrope-6" d="M673 -30Q515 -30 389 25Q262 80 181 182Q99 285 77 426L327 464Q359 336 458 266Q558 196 688 196Q765 196 833 220Q901 244 944 290Q986 336 986 403Q986 433 976 458Q966 484 947 504Q927 524 897 540Q866 556 826 569L454 679Q406 692 350 716Q295 740 245 781Q196 822 164 887Q133 952 133 1047Q133 1186 203 1280Q274 1375 394 1422Q513 1469 659 1468Q807 1467 923 1417Q1039 1368 1117 1274Q1195 1180 1227 1047L968 1002Q952 1078 906 1131Q861 1185 795 1213Q730 1241 656 1243Q584 1244 522 1222Q461 1199 424 1157Q386 1115 386 1059Q386 1006 418 972Q450 939 498 919Q546 900 594 887L852 815Q905 801 971 777Q1037 753 1098 710Q1159 667 1198 597Q1238 527 1238 419Q1238 307 1192 223Q1146 138 1066 82Q987 26 885 -2Q784 -30 673 -30Z"/><path id="manrope-7" d="M140 0V1440H384L1052 425V1440H1296V0H1052L384 1015V0Z"/></defs>
   <style>
     .relay { animation: line-relay 6s cubic-bezier(.42,0,.3,1) infinite; }
     .orbit-forward { animation: hero-spin 9s linear infinite; }
@@ -48,7 +48,7 @@
       <path d="M-17 17h34" stroke="#56565b" stroke-width="1.4"/>
     </g>
   </g>
-  <text class="name" x="400" y="99" text-anchor="middle" fill="#f7f7fb" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="700" letter-spacing="1.1">AHMED HASSAAN</text>
+  <g class="name" aria-label="AHMED HASSAAN"><g fill="#f7f7fb" transform="translate(155.428 99) scale(0.028 -0.028)"><use href="#manrope-0" x="0"/><use href="#manrope-1" x="1381"/><use href="#manrope-2" x="2863"/><use href="#manrope-3" x="4613"/><use href="#manrope-4" x="5822"/><use href="#manrope-1" x="7701"/><use href="#manrope-0" x="9184"/><use href="#manrope-6" x="10565"/><use href="#manrope-6" x="11919"/><use href="#manrope-0" x="13273"/><use href="#manrope-0" x="14653"/><use href="#manrope-7" x="16034"/></g></g>
   <rect class="underline" x="218" y="118" width="364" height="2" fill="#dc2626" rx="1"/>
   <g clip-path="url(#underline-window)">
     <g class="relay" fill="#dc2626">
