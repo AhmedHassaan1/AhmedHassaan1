@@ -1,26 +1,39 @@
 <!doctype html>
-<html lang="en" data-project="fat7t-5er">
+<html lang="en" dir="ltr" data-project="fat7t-5er">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Desktop demos, live mobile previews, and screenshots from Ahmed Hassaan’s web projects.">
   <title>Selected work — Ahmed Hassaan</title>
-  <link rel="stylesheet" href="studio.css?v=project-identities">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400..800&amp;display=swap">
+  <link rel="stylesheet" href="studio.css?v=bilingual-studio">
   <script defer src="https://cdn.jsdelivr.net/npm/motion@12.23.24/dist/motion.js"></script>
-  <script defer src="studio.js?v=project-identities"></script>
+  <script defer src="studio.js?v=bilingual-studio"></script>
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="https://github.com/AhmedHassaan1">Ahmed Hassaan</a>
-    <a href="#contact">Contact ↓</a>
+    <a class="brand" href="https://github.com/AhmedHassaan1" data-ar="أحمد حسان">Ahmed Hassaan</a>
+    <div class="top-actions">
+      <button id="language" type="button" lang="ar" aria-label="العربية" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="12" cy="12" r="9" />
+          <ellipse cx="12" cy="12" rx="4" ry="9" />
+          <path d="M3 12h18" />
+        </svg>
+        <span>العربية</span>
+      </button>
+      <a href="#contact" data-ar="تواصل ↓">Contact ↓</a>
+    </div>
   </header>
   <main class="shell">
     <div class="head">
       <div>
-        <h1>Selected work</h1>
-        <p>Watch the desktop flow, then try it on the live phone.</p>
+        <h1 data-ar="مشاريع مختارة">Selected work</h1>
+        <p data-ar="شاهد جولة نسخة الكمبيوتر، ثم جرّب الموقع مباشرةً على شاشة الهاتف.">Watch the desktop flow, then try it on the live phone.</p>
       </div>
-      <nav aria-label="Projects" class="tabs">
+      <nav aria-label="Projects" data-ar-label="المشاريع" class="tabs">
         <a href="#fat7t-5er">Fat7t 5er</a>
         <a href="#zeda-barber">ZEDA Barber</a>
         <a href="#da3wa-invitations">Da3wa Invitations</a>
@@ -33,9 +46,9 @@
           <h2 id="project-title"></h2>
           <p class="intro" id="project-desc"></p>
           <div class="links">
-            <a id="project-live" target="_blank" rel="noopener">Open live site <span aria-hidden="true">↗</span></a>
+            <a id="project-live" target="_blank" rel="noopener"><span data-ar="زيارة الموقع">Open live site</span> <span aria-hidden="true">↗</span></a>
           </div>
-          <ul class="stack" id="project-stack" aria-label="Tech stack"></ul>
+          <ul class="stack" id="project-stack" aria-label="Tech stack" data-ar-label="التقنيات المستخدمة"></ul>
         </div>
         <div class="project-art" aria-hidden="true">
           <svg data-art="fat" viewBox="0 0 480 260" fill="none">
@@ -126,7 +139,7 @@
       <div class="stage">
         <section class="desktop-panel" aria-labelledby="desktop-title">
           <div class="panel-head">
-            <h3 id="desktop-title">Desktop walkthrough</h3>
+            <h3 id="desktop-title" data-ar="جولة على الكمبيوتر">Desktop walkthrough</h3>
             <button id="play" type="button" aria-pressed="false">Play GIF</button>
           </div>
           <div class="desktop-frame">
@@ -134,30 +147,30 @@
           </div>
           <div class="panel-foot">
             <p id="project-tour"></p>
-            <a id="gif-link" target="_blank" rel="noopener">Open full-size GIF ↗</a>
+            <a id="gif-link" target="_blank" rel="noopener" data-ar="فتح GIF بالحجم الكامل ↗">Open full-size GIF ↗</a>
           </div>
         </section>
         <section class="phone-panel" aria-labelledby="phone-title">
           <div class="panel-head">
-            <h3 id="phone-title">Live mobile site</h3>
-            <a id="phone-link" target="_blank" rel="noopener">Open ↗</a>
+            <h3 id="phone-title" data-ar="الموقع على الهاتف">Live mobile site</h3>
+            <a id="phone-link" target="_blank" rel="noopener" data-ar="فتح ↗">Open ↗</a>
           </div>
           <div class="phone">
             <iframe id="phone" title="Live mobile website"
               sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
               referrerpolicy="strict-origin-when-cross-origin"></iframe>
             <div id="phone-fallback" class="phone-fallback" hidden>
-              <img id="phone-poster" alt="Mobile layout of the live storefront">
+              <img id="phone-poster" alt="">
               <div>
-                <a id="phone-window" target="_blank" rel="noopener">Open live mobile window ↗</a>
-                <p>Fat7t 5er opens in its own window.</p>
+                <a id="phone-window" target="_blank" rel="noopener" data-ar="فتح نسخة الهاتف في نافذة جديدة ↗">Open live mobile window ↗</a>
+                <p data-ar="يفتح فتحة خير في نافذة مستقلة.">Fat7t 5er opens in its own window.</p>
               </div>
             </div>
           </div>
         </section>
       </div>
       <section class="gallery" aria-labelledby="gallery-title">
-        <h3 id="gallery-title">Screenshots</h3>
+        <h3 id="gallery-title" data-ar="لقطات الشاشة">Screenshots</h3>
         <div id="gallery-grid" class="cards"></div>
       </section>
     </article>
@@ -166,13 +179,13 @@
   <dialog id="lightbox" aria-labelledby="image-caption">
     <div class="lightbox-head">
       <strong id="image-caption"></strong>
-      <button id="close-view" type="button" aria-label="Close image">Close <kbd>Esc</kbd></button>
+      <button id="close-view" type="button" aria-label="Close image" data-ar-label="إغلاق الصورة"><span data-ar="إغلاق">Close</span> <kbd lang="en" dir="ltr">Esc</kbd></button>
     </div>
     <img id="full-image" alt="">
     <div class="lightbox-foot">
-      <button id="previous-view" type="button">← Previous</button>
-      <span id="image-index" aria-live="polite"></span>
-      <button id="next-view" type="button">Next →</button>
+      <button id="previous-view" type="button" data-ar="→ السابق">← Previous</button>
+      <span id="image-index" dir="ltr" aria-live="polite"></span>
+      <button id="next-view" type="button" data-ar="التالي ←">Next →</button>
     </div>
   </dialog>
   <footer class="foot" id="contact">
@@ -182,14 +195,14 @@
       <path class="foot-signal" d="M0 55C180 55 200 12 400 47S630 84 800 36" stroke="var(--accent)" stroke-width="2" stroke-dasharray="57 745"/>
     </svg>
     <div class="foot-copy">
-      <h2>Thanks for stopping by.</h2>
-      <p>Let’s work together.</p>
+      <h2 data-ar="شكرًا لزيارتك.">Thanks for stopping by.</h2>
+      <p data-ar="لنعمل معًا.">Let’s work together.</p>
     </div>
-    <nav aria-label="Contact links">
-      <a href="https://github.com/AhmedHassaan1">GitHub <span aria-hidden="true">↗</span></a>
-      <a href="https://www.linkedin.com/in/ahmd-hsan2/">LinkedIn <span aria-hidden="true">↗</span></a>
-      <a href="mailto:a.hassaan.emam@gmail.com">Email <span aria-hidden="true">↗</span></a>
-      <a href="https://wa.me/201022677775">WhatsApp <span aria-hidden="true">↗</span></a>
+    <nav aria-label="Contact links" data-ar-label="روابط التواصل">
+      <a href="https://github.com/AhmedHassaan1" lang="en" dir="ltr">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/ahmd-hsan2/" lang="en" dir="ltr">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="mailto:a.hassaan.emam@gmail.com"><bdi data-ar="البريد الإلكتروني">Email</bdi> <span aria-hidden="true">↗</span></a>
+      <a href="https://wa.me/201022677775" lang="en" dir="ltr">WhatsApp <span aria-hidden="true">↗</span></a>
     </nav>
   </footer>
 </body>
