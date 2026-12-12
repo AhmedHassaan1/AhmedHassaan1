@@ -425,8 +425,6 @@ kbd, #image-index { color: var(--muted); }
 [dir="rtl"] .panel-foot p { font-family: var(--cairo); }
 
 /* Project illustrations stay readable while small accents loop around them. */
-.device-float { animation: device-float 7s ease-in-out infinite; }
-.device-scan { animation: device-scan 7s ease-in-out infinite; }
 .trace-signal { animation: trace-signal 5s linear infinite; }
 .barber-band { animation: barber-band 4.6s linear infinite; }
 .razor-pivot { animation: razor-pivot 8s cubic-bezier(.45,0,.55,1) infinite; }
@@ -436,8 +434,6 @@ kbd, #image-index { color: var(--muted); }
 .invite-glints { animation: invite-glints 7s ease-in-out infinite; }
 .foot-signal { animation: foot-signal 10s linear infinite; }
 
-@keyframes device-float { 0%,100% { transform:translateY(0); } 45%,62% { transform:translateY(-9px); } }
-@keyframes device-scan { 0%,15% { transform:translateY(-44px); } 73%,100% { transform:translateY(190px); } }
 @keyframes trace-signal { to { stroke-dashoffset:-100; } }
 @keyframes barber-band { to { transform:translateX(48px); } }
 @keyframes razor-pivot { 0%,100% { transform:rotate(-7deg); } 48%,64% { transform:rotate(23deg); } }
