@@ -6,7 +6,7 @@
   <img src="docs/media/ryme/hero-divider.svg" alt="" width="100%">
 </picture>
 
-<p align="center"><a name="about"></a><img src="docs/media/ryme/about.svg" alt="About Me. Hi, I’m Ahmed Hassaan. Marketing Manager &amp; Creative Technologist · Engaz Media · Egypt. I build business websites, online stores, landing pages and management systems." width="100%"></p>
+<p align="center"><a name="about"></a><img src="docs/media/ryme/about.svg" alt="About Me. Hi, I’m Ahmed Hassaan. Digital Marketing Manager &amp; Full-Stack Developer · Engaz Media · Egypt. I build business websites, online stores, landing pages and management systems." width="100%"></p>
 
 <p align="center">
   <a href="#selected-work"><img src="docs/media/ryme/button-projects.svg" alt="Projects" width="91" height="40"></a>
