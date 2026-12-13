@@ -64,7 +64,6 @@ const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const pointer = matchMedia("(pointer: fine)");
 const lightbox = $("lightbox");
 const languageButton = $("language");
-const languageKey = "ah-studio-language";
 const root = document.documentElement;
 const tabs = document.querySelectorAll(".tabs a");
 const translatedText = [...document.querySelectorAll("[data-ar]")].map(element => [element, element.textContent]);
@@ -86,11 +85,6 @@ function imagePath(shot) { return `media/${project.key}-${shot[0]}.webp`; }
 function tourPath() { return `media/${project.key}-desktop.gif`; }
 function projectCopy(item) { return language === "ar" ? item.ar : item; }
 function shotLabel(shot) { return shot[language === "ar" ? 2 : 1]; }
-
-function storedLanguage() {
-  try { return localStorage.getItem(languageKey) === "ar" ? "ar" : "en"; }
-  catch { return "en"; }
-}
 
 function setLanguage(next) {
   language = next;
@@ -241,14 +235,12 @@ function render() {
   }));
   $("gallery-grid").replaceChildren(...project.shots.map(createCard));
   renderProjectText();
-  animate(document.querySelector(".project-copy"), { opacity: [.7, 1], y: [9, 0] }, { duration: .36 });
+  animate(document.querySelector(".project-copy"), { opacity: [.7, 1], y: [4, 0] }, { duration: .36 });
   animate(document.querySelector(".project-art"), { opacity: [.55, 1] }, { duration: .48 });
 }
 
 languageButton.addEventListener("click", () => {
   setLanguage(language === "en" ? "ar" : "en");
-  try { localStorage.setItem(languageKey, language); }
-  catch { /* The switch still works when browser storage is unavailable. */ }
 });
 $("play").addEventListener("click", () => setPlaying(!playing));
 $("phone-window").addEventListener("click", event => {
@@ -267,7 +259,7 @@ lightbox.addEventListener("keydown", event => {
   }
 });
 addEventListener("hashchange", render);
-setLanguage(storedLanguage());
+setLanguage("en");
 render();
 
 const shot = new URLSearchParams(location.search).get("shot");
