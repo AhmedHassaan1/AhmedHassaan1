@@ -21,6 +21,7 @@
   <a href="https://linktr.ee/ahmedhassaan">Linktree (ahmedhassaan)</a> ·
   <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/ahmd-hsan2/">LinkedIn</a> ·
+  <a href="https://www.upwork.com/freelancers/~01e7c1570b575b6f7d">Upwork</a> ·
   <a href="https://wa.me/201022677775">WhatsApp</a>
 </p>
 
