@@ -16,6 +16,16 @@
   <a href="#contact"><img src="docs/media/ryme/button-contact.svg" alt="Contact" width="89" height="40"></a>
 </p>
 
+<p align="center">
+  <b>Official links:</b>
+  <a href="https://linktr.ee/ahmedhassaan">Linktree (ahmedhassaan)</a> ·
+  <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/ahmd-hsan2/">LinkedIn</a> ·
+  <a href="https://wa.me/201022677775">WhatsApp</a>
+</p>
+
+<p align="center"><sub>Ahmed Hassaan (Ahmed Hassan) — Digital Marketing Manager &amp; Full-Stack Developer in Egypt.</sub></p>
+
 ## Selected work
 
 <h3><a name="fat7t-5er"></a><picture><img src="docs/media/ryme/project-fat7t-5er.svg" alt="Fat7t 5er" width="100%"></picture></h3>
@@ -109,6 +119,7 @@ A **digital invitation catalog** with animated openings and Arabic and English p
 
 <p align="center">
   <a href="https://github.com/AhmedHassaan1"><img src="docs/media/ryme/contact-github.svg" alt="GitHub" width="144"></a>
+  <a href="https://linktr.ee/ahmedhassaan"><img src="https://img.shields.io/badge/Linktree-ahmedhassaan-39E09B?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree - Ahmed Hassaan" height="40"></a>
   <a href="https://www.linkedin.com/in/ahmd-hsan2/"><img src="docs/media/ryme/contact-linkedin.svg" alt="LinkedIn" width="144"></a>
   <a href="https://ahmedhassaan1.github.io/AhmedHassaan1/"><img src="docs/media/ryme/contact-studio.svg" alt="Project Studio" width="144"></a>
   <a href="mailto:a.hassaan.emam@gmail.com"><img src="docs/media/ryme/contact-email.svg" alt="Email" width="144"></a>

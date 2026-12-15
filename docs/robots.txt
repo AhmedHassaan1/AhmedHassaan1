@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedhassaan1.github.io/AhmedHassaan1/sitemap.xml
