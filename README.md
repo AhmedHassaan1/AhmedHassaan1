@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://ahmedhassaan1.github.io/"><picture><source media="(max-width: 600px)" srcset="assets/readme/hero-m.svg"><img src="assets/readme/hero.svg" alt="Ahmed Hassaan. Media Buyer &amp; Creative Technologist. Founder of Engaz.Media" width="100%"></picture></a>
+<a href="https://ahmedhassaan1.github.io/"><picture><source media="(max-width: 600px)" srcset="assets/readme/hero-2-m.svg"><img src="assets/readme/hero-2.svg" alt="Ahmed Hassaan. Media Buyer &amp; Creative Technologist. Founder of Engaz.Media" width="100%"></picture></a>
 </p>
 
 <p align="center">
