@@ -44,14 +44,6 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 600px)" srcset="assets/readme/title-contributions-m.svg"><img src="assets/readme/title-contributions.svg" alt="Contributions" width="100%"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(max-width: 600px)" srcset="assets/readme/grid-m.svg"><img src="assets/readme/grid.svg" alt="GitHub contributions" width="100%"></picture>
-</p>
-
-<p align="center">
 <a href="https://ahmedhassaan1.github.io/start/"><picture><source media="(max-width: 600px)" srcset="assets/readme/footer-m.svg"><img src="assets/readme/footer.svg" alt="Let’s work together. Engaz.Media" width="100%"></picture></a>
 </p>
 
