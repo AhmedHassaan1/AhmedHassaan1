@@ -36,6 +36,10 @@
 </p>
 
 <p align="center">
+<a href="https://ahmedhassaan1.github.io/AhmedHassaan1/"><picture><source media="(max-width: 600px)" srcset="assets/readme/studio-m.svg"><img src="assets/readme/studio.svg" alt="Project Studio" width="100%"></picture></a>
+</p>
+
+<p align="center">
 <picture><source media="(max-width: 600px)" srcset="assets/readme/title-stack-m.svg"><img src="assets/readme/title-stack.svg" alt="Stack" width="100%"></picture>
 </p>
 
